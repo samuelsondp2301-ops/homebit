@@ -1,0 +1,38 @@
+body {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #FFFFFF;
+    color: #0A192F;
+    overflow-x: hidden;
+}
+h1, h2, h3, .font-serif {
+    font-family: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+}
+.hb-logo-frame {
+    background: linear-gradient(135deg, #0A192F 0%, #0F294A 70%, #1E40AF 100%);
+    box-shadow: 0 8px 20px -6px rgba(10, 25, 47, 0.35), inset 0 0 0 1px rgba(56, 189, 248, 0.35);
+}
+.hb-whatsapp-float {
+    box-shadow: 0 12px 28px -6px rgba(10, 25, 47, 0.45), 0 0 0 2px rgba(6, 182, 212, 0.35);
+}
+.hb-hero-select {
+    background-color: #FFFFFF;
+    color: #0A192F;
+}
+.hb-hero-select option {
+    background-color: #FFFFFF;
+    color: #0A192F;
+}
+@media print {
+    body * { visibility: hidden; }
+    #printable-area, #printable-area * { visibility: visible; }
+    #printable-area {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #FFFFFF;
+        padding: 24px;
+        z-index: 9999;
+    }
+    .no-print { display: none !important; }
+}
